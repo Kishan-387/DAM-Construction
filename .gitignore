@@ -1,0 +1,10 @@
+# Netlify local build state
+.netlify/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
