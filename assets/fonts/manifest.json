@@ -1,0 +1,110 @@
+{
+ "Inter-400-normal-latin-ext.woff2": {
+  "family": "Inter",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "Inter-400-normal-latin.woff2": {
+  "family": "Inter",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "Inter-500-normal-latin-ext.woff2": {
+  "family": "Inter",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "Inter-500-normal-latin.woff2": {
+  "family": "Inter",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "Inter-600-normal-latin-ext.woff2": {
+  "family": "Inter",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "Inter-600-normal-latin.woff2": {
+  "family": "Inter",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "Inter-700-normal-latin-ext.woff2": {
+  "family": "Inter",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "Inter-700-normal-latin.woff2": {
+  "family": "Inter",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "Inter-800-normal-latin-ext.woff2": {
+  "family": "Inter",
+  "weight": "800",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "Inter-800-normal-latin.woff2": {
+  "family": "Inter",
+  "weight": "800",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "JetBrainsMono-400-normal-latin-ext.woff2": {
+  "family": "JetBrains Mono",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "JetBrainsMono-400-normal-latin.woff2": {
+  "family": "JetBrains Mono",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "JetBrainsMono-500-normal-latin-ext.woff2": {
+  "family": "JetBrains Mono",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin-ext"
+ },
+ "JetBrainsMono-500-normal-latin.woff2": {
+  "family": "JetBrains Mono",
+  "weight": "500",
+  "style": "normal",
+  "subset": "latin"
+ },
+ "PlayfairDisplay-400-italic-latin-ext.woff2": {
+  "family": "Playfair Display",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext"
+ },
+ "PlayfairDisplay-400-italic-latin.woff2": {
+  "family": "Playfair Display",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin"
+ },
+ "PlayfairDisplay-500-italic-latin-ext.woff2": {
+  "family": "Playfair Display",
+  "weight": "500",
+  "style": "italic",
+  "subset": "latin-ext"
+ },
+ "PlayfairDisplay-500-italic-latin.woff2": {
+  "family": "Playfair Display",
+  "weight": "500",
+  "style": "italic",
+  "subset": "latin"
+ }
+}

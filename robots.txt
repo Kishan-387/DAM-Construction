@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+# Demo site. Replace the sitemap host with your live domain before launch.
+Sitemap: https://www.damconstructions.in/sitemap.xml
